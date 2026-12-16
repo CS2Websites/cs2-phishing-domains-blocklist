@@ -1,0 +1,80 @@
+[
+  {
+    "domain": "csfolat.com",
+    "target": "csfloat.com",
+    "type": "typosquat_phishing",
+    "risk": "critical"
+  },
+  {
+    "domain": "csflot.com",
+    "target": "csfloat.com",
+    "type": "typosquat_phishing",
+    "risk": "critical"
+  },
+  {
+    "domain": "csmoney.to",
+    "target": "cs.money",
+    "type": "domain_clone",
+    "risk": "critical"
+  },
+  {
+    "domain": "cs2hub.se",
+    "target": "cs2hub.ca",
+    "type": "domain_clone",
+    "risk": "high"
+  },
+  {
+    "domain": "steampowered-verification.com",
+    "target": "steampowered.com",
+    "type": "credential_theft",
+    "risk": "critical"
+  },
+  {
+    "domain": "steampowered-payment.com",
+    "target": "steampowered.com",
+    "type": "credential_theft",
+    "risk": "critical"
+  },
+  {
+    "domain": "steam-login.ru",
+    "target": "steamcommunity.com",
+    "type": "fake_openid",
+    "risk": "critical"
+  },
+  {
+    "domain": "steamcomunity.ru",
+    "target": "steamcommunity.com",
+    "type": "fake_openid",
+    "risk": "critical"
+  },
+  {
+    "domain": "steamcommunity.page",
+    "target": "steamcommunity.com",
+    "type": "fake_openid",
+    "risk": "critical"
+  },
+  {
+    "domain": "tradeit-bonus.net",
+    "target": "tradeit.gg",
+    "type": "impersonation",
+    "risk": "critical"
+  },
+  {
+    "domain": "clashgg-coins.com",
+    "target": "clash.gg",
+    "type": "fake_giveaway",
+    "risk": "critical"
+  },
+  {
+    "domain": "free-knife-steam-gift.xyz",
+    "target": "steamcommunity.com",
+    "type": "credential_theft",
+    "risk": "critical"
+  },
+  {
+    "domain": "hellcase.org",
+    "target": "hellcase.com",
+    "type": "impersonation",
+    "risk": "high"
+  }
+]
