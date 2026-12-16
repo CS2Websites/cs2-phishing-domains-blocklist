@@ -31,3 +31,11 @@ function isBlocked(url) {
   const hostname = new URL(url).hostname.replace(/^www\./, "");
   return blocklist.some(item => item.domain === hostname);
 }
+import requests
+
+url = "https://raw.githubusercontent.com/TaczCS/cs2-phishing-domains-blocklist/main/domains.json"
+data = requests.get(url).json()
+blocked_domains = {item["domain"] for item in data}
+
+def check_domain(domain):
+    return domain.lower().replace("www.", "") in blocked_domains
