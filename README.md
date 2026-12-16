@@ -39,6 +39,10 @@ function isBlocked(url) {
   return blocklist.some(item => item.domain === hostname);
 }
 
+
+Python
+
+
 import requests
 
 url = "https://raw.githubusercontent.com/TaczCS/cs2-phishing-domains-blocklist/main/domains.json"
@@ -47,3 +51,22 @@ blocked_domains = {item["domain"] for item in data}
 
 def check_domain(domain):
     return domain.lower().replace("www.", "") in blocked_domains
+
+
+
+
+
+Reporting New Phishing Domains
+
+
+
+Found an active phishing link or suspicious CS2 website?
+
+
+
+
+
+Submit a scan via the CS2Websites Scam Detector for automated sandbox analysis.
+
+
+Open a Pull Request or Issue in this repository following the format in domains.json.
